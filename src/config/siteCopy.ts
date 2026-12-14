@@ -11,9 +11,9 @@ export const siteCopy = {
     friends: 'Friends',
     about: 'About & support'
   },
-  dashboardHeading: 'Grow stronger. Move more freely.',
+  dashboardHeading: 'Grow stronger. Exercise better.',
   workoutHeading: 'Your workout studio',
   atlasHeading: 'Your muscle atlas',
   libraryHeading: 'Movement library',
-  accentMessage: 'Every step counts.'
+  accentMessage: 'Every rep counts.'
 } as const;
